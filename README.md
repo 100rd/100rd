@@ -1,14 +1,26 @@
-Experienced DevOps/Platform engineer with a bias toward automation, simplicity, and trust.
-I don’t believe in hero culture or over-engineering. My work is driven by laziness in its best form: building things once, making them reliable, and letting them run with minimal babysitting.
+# Igor Gerasimov
 
-I’ve worked across clouds, clusters, and continents. I enjoy fixing messes others avoid — legacy Terraform states, forgotten Helm releases, half-migrated secrets, and everything in-between.
-Think of me as the platform janitor: I come in quietly, clean things up, set up self-healing systems, and leave things better than I found them.
+**Platform Engineering Manager · Principal Platform Engineer**  
+Kraków, Poland (CET/CEST) · Remote (EU/US) · [LinkedIn](https://www.linkedin.com/in/gigor123/) · AWS Solutions Architect — Professional
+
+I lead platform teams and architect cloud, bare-metal, and AI infrastructure that stays calm under load.  
+My bias is toward automation, clear written decisions (RFCs/ADRs), and boring, well-tested foundations over hype.
+
+## Selected Technical Work
+
+| Repository | Focus | Highlights |
+|------------|-------|------------|
+| [**platform-design**](https://github.com/100rd/platform-design) | Multi-account AWS, UK bare-metal & edge reference platform | 143 Terraform modules, 158 Terragrunt units, 57 ADRs, 35 CI/CD & policy gates, AI-SRE, Go failover controllers |
+| [**aws-trading-platform**](https://github.com/100rd/aws-trading-platform) | Low-latency, cell-based multi-region trading infra | Terragrunt cells, EKS, TGW peering, Global Accelerator, Aurora Global DB, NATS JetStream, ArgoCD |
+| [**portfolio**](https://github.com/100rd/portfolio) | Career technical deep-dive & hands-on code examples | Multi-region ArgoCD/Flux, Terragrunt, custom K8s operator, observability design, synced career overview |
+| [**advanced-gitops-experiments**](https://github.com/100rd/advanced-gitops-experiments) | Progressive delivery & GitOps patterns | ArgoCD, Kargo, multi-stage promotion experiments |
+| [**shared-actions**](https://github.com/100rd/shared-actions) | Reusable CI/CD building blocks | Standardized GitHub Actions workflows for delivery teams |
 
 What I value:
- • Automation > repetition
- • Processes that trust people, not gate them
- • Stable systems over shiny ones
- • Honest communication, low ego, high ownership
+- Automation > repetition
+- Processes that trust people, not gate them
+- Stable systems over shiny ones
+- Honest communication, low ego, high ownership
 
 # Engineering Philosophy & Principles
 
